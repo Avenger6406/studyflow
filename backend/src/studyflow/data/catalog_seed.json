@@ -1,0 +1,152 @@
+[
+  {
+    "code": "PRP201c",
+    "name": "Python Programming",
+    "self_study_hours": 105,
+    "chapters": [
+      {"title": "Python basics and the environment", "weight": 0.75},
+      {"title": "Control flow", "weight": 1},
+      {"title": "Functions and modules", "weight": 1.25},
+      {"title": "Strings", "weight": 1},
+      {"title": "Lists and tuples", "weight": 1},
+      {"title": "Dictionaries and sets", "weight": 1},
+      {"title": "Files and exceptions", "weight": 1.25},
+      {"title": "Object-oriented Python", "weight": 1.5},
+      {"title": "CSV, JSON and SQLite", "weight": 1.25},
+      {"title": "Charts with matplotlib", "weight": 1}
+    ],
+    "assessments": [
+      {"kind": "assignment", "title": "Assignment", "weight_percent": 10},
+      {"kind": "progress_test", "title": "Progress Test 1", "weight_percent": 10, "covers_through_chapter": 4},
+      {"kind": "progress_test", "title": "Progress Test 2", "weight_percent": 10, "covers_through_chapter": 7},
+      {"kind": "practical_exam", "title": "Practical Exam", "weight_percent": 30},
+      {"kind": "final_exam", "title": "Final Exam", "weight_percent": 40}
+    ]
+  },
+  {
+    "code": "SWT301",
+    "name": "Software Testing",
+    "self_study_hours": 104,
+    "chapters": [
+      {"title": "Fundamentals of testing", "weight": 1},
+      {"title": "Testing throughout the software life cycle", "weight": 1},
+      {"title": "Static testing and reviews", "weight": 1},
+      {"title": "Black-box techniques: equivalence partitioning and BVA", "weight": 1.5},
+      {"title": "Decision tables and state transitions", "weight": 1.25},
+      {"title": "White-box testing and coverage", "weight": 1.5},
+      {"title": "Test management and defect reports", "weight": 1},
+      {"title": "Test automation and tools", "weight": 1.25}
+    ],
+    "assessments": [
+      {"kind": "assignment", "title": "Lab exercises", "weight_percent": 10},
+      {"kind": "progress_test", "title": "Progress Test 1", "weight_percent": 10, "covers_through_chapter": 3},
+      {"kind": "progress_test", "title": "Progress Test 2", "weight_percent": 10, "covers_through_chapter": 6},
+      {"kind": "practical_exam", "title": "Practical Exam", "weight_percent": 30},
+      {"kind": "final_exam", "title": "Final Exam", "weight_percent": 40}
+    ]
+  },
+  {
+    "code": "WDU203c",
+    "name": "UI/UX Design",
+    "self_study_hours": 100,
+    "chapters": [
+      {"title": "Design thinking and user research", "weight": 1.25},
+      {"title": "Personas and user journeys", "weight": 1},
+      {"title": "Information architecture", "weight": 1},
+      {"title": "Wireframing", "weight": 1},
+      {"title": "Visual design principles", "weight": 1.25},
+      {"title": "Prototyping", "weight": 1.25},
+      {"title": "Usability testing", "weight": 1},
+      {"title": "Accessibility", "weight": 0.75}
+    ],
+    "assessments": [
+      {"kind": "assignment", "title": "Online course quizzes", "weight_percent": 30},
+      {"kind": "project", "title": "Design project", "weight_percent": 30},
+      {"kind": "final_exam", "title": "Final Exam", "weight_percent": 40}
+    ]
+  },
+  {
+    "code": "SSG105",
+    "name": "Communication and In-Group Working Skills",
+    "self_study_hours": 90,
+    "chapters": [
+      {"title": "Foundations of communication", "weight": 1},
+      {"title": "Listening and feedback", "weight": 0.75},
+      {"title": "Written business communication", "weight": 1.25},
+      {"title": "Reports and proposals", "weight": 1.25},
+      {"title": "Presentations and persuasion", "weight": 1},
+      {"title": "Meetings and teamwork", "weight": 1},
+      {"title": "Conflict and negotiation", "weight": 0.75}
+    ],
+    "assessments": [
+      {"kind": "presentation", "title": "Group presentation", "weight_percent": 30},
+      {"kind": "assignment", "title": "Participation", "weight_percent": 10},
+      {"kind": "progress_test", "title": "Progress Test", "weight_percent": 20, "covers_through_chapter": 4},
+      {"kind": "final_exam", "title": "Final Exam", "weight_percent": 40}
+    ]
+  },
+  {
+    "code": "DBI202",
+    "name": "Introduction to Databases",
+    "self_study_hours": 105,
+    "chapters": [
+      {"title": "Database concepts and ER modelling", "weight": 1.25},
+      {"title": "The relational model", "weight": 1},
+      {"title": "Relational algebra", "weight": 1},
+      {"title": "SQL: DDL and basic queries", "weight": 1},
+      {"title": "SQL: joins, grouping and subqueries", "weight": 1.5},
+      {"title": "Normalisation", "weight": 1.5},
+      {"title": "Views, indexes and transactions", "weight": 1},
+      {"title": "Stored procedures and triggers", "weight": 1}
+    ],
+    "assessments": [
+      {"kind": "assignment", "title": "Assignment", "weight_percent": 10},
+      {"kind": "progress_test", "title": "Progress Test", "weight_percent": 20, "covers_through_chapter": 4},
+      {"kind": "practical_exam", "title": "Practical Exam", "weight_percent": 30},
+      {"kind": "final_exam", "title": "Final Exam", "weight_percent": 40}
+    ]
+  },
+  {
+    "code": "CSD201",
+    "name": "Data Structures and Algorithms",
+    "self_study_hours": 105,
+    "chapters": [
+      {"title": "Algorithm analysis", "weight": 1},
+      {"title": "Linked lists", "weight": 1},
+      {"title": "Stacks and queues", "weight": 1},
+      {"title": "Recursion", "weight": 1.25},
+      {"title": "Trees and binary search trees", "weight": 1.5},
+      {"title": "Balanced trees and heaps", "weight": 1.5},
+      {"title": "Hashing", "weight": 1},
+      {"title": "Sorting", "weight": 1.25},
+      {"title": "Graphs and shortest paths", "weight": 1.5}
+    ],
+    "assessments": [
+      {"kind": "assignment", "title": "Assignment", "weight_percent": 10},
+      {"kind": "progress_test", "title": "Progress Test", "weight_percent": 20, "covers_through_chapter": 5},
+      {"kind": "practical_exam", "title": "Practical Exam", "weight_percent": 30},
+      {"kind": "final_exam", "title": "Final Exam", "weight_percent": 40}
+    ]
+  },
+  {
+    "code": "SWR302",
+    "name": "Software Requirements",
+    "self_study_hours": 104,
+    "chapters": [
+      {"title": "Requirements engineering overview", "weight": 0.75},
+      {"title": "Stakeholders and elicitation", "weight": 1.25},
+      {"title": "Use cases and user stories", "weight": 1.25},
+      {"title": "Context diagrams and data flows", "weight": 1},
+      {"title": "State and activity modelling", "weight": 1},
+      {"title": "Business rules and non-functional requirements", "weight": 1},
+      {"title": "Writing the SRS", "weight": 1.25},
+      {"title": "Validation and requirements management", "weight": 1}
+    ],
+    "assessments": [
+      {"kind": "project", "title": "Requirements project", "weight_percent": 30},
+      {"kind": "progress_test", "title": "Progress Test", "weight_percent": 10, "covers_through_chapter": 4},
+      {"kind": "practical_exam", "title": "Practical Exam", "weight_percent": 20},
+      {"kind": "final_exam", "title": "Final Exam", "weight_percent": 40}
+    ]
+  }
+]
