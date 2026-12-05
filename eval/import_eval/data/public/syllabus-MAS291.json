@@ -1,0 +1,106 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "MAS291",
+      "name": "Statistics and Probability",
+      "self_study_hours": 100,
+      "chapters": [
+        {
+          "title": "Descriptive statistics",
+          "sessions": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Probability",
+          "sessions": [
+            4,
+            5
+          ]
+        },
+        {
+          "title": "Random variables",
+          "sessions": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "title": "Discrete distributions",
+          "sessions": [
+            10,
+            11
+          ]
+        },
+        {
+          "title": "Continuous distributions",
+          "sessions": [
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "title": "Sampling distributions",
+          "sessions": [
+            17,
+            18
+          ]
+        },
+        {
+          "title": "Confidence intervals",
+          "sessions": [
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "title": "Hypothesis tests",
+          "sessions": [
+            22,
+            23,
+            24
+          ]
+        },
+        {
+          "title": "Linear regression",
+          "sessions": [
+            25,
+            26,
+            27
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "quiz",
+          "title": "Quiz",
+          "weight_percent": 10
+        },
+        {
+          "kind": "assignment",
+          "title": "Lab",
+          "weight_percent": 20
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test",
+          "weight_percent": 20
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 50
+        }
+      ]
+    }
+  ]
+}

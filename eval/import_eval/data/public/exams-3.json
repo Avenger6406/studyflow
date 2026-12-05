@@ -1,0 +1,64 @@
+{
+  "document_type": "exam_schedule",
+  "contains_personal_data": true,
+  "courses": [
+    {
+      "code": "SWT301",
+      "name": "Software Testing",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-04"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "code": "MAS291",
+      "name": "Statistics and Probability",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "code": "SWR302",
+      "name": "Software Requirements",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-08"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "code": "DBI202",
+      "name": "Introduction to Databases",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+SYLLABUS
+1	Course Name	Python Programming
+2	Course Code	PRP201c
+3	No of credits	3
+4	Degree Level	Bachelor
+5	Time Allocation	Study hours (150h) = 45h contact hours + 1h final exam + 104h self-study
+6	Pre-requisite	None
+7	Scoring scale	10
+Session	Topic	Learning-Teaching Type	LO	Student's task
+1	Chapter 1: Python basics and the environment (part 1)	Offline	LO1	Read materials
+2	Chapter 1: Python basics and the environment (part 2)	Offline	LO1	Read materials
+3	Chapter 2: Control flow (part 1)	Offline	LO1	Read materials
+4	Chapter 2: Control flow (part 2)	Offline	LO1	Read materials
+5	Chapter 3: Functions and modules (part 1)	Offline	LO1	Read materials
+6	Chapter 3: Functions and modules (part 2)	Offline	LO2	Read materials
+7	Chapter 3: Functions and modules (part 3)	Offline	LO2	Read materials
+8	Chapter 4: Strings (part 1)	Offline	LO2	Read materials
+9	Chapter 4: Strings (part 2)	Offline	LO2	Read materials
+10	Chapter 4: Strings (part 3)	Offline	LO2	Read materials
+11	Chapter 5: Lists and tuples (part 1)	Offline	LO2	Read materials
+12	Chapter 5: Lists and tuples (part 2)	Offline	LO3	Read materials
+13	Chapter 5: Lists and tuples (part 3)	Offline	LO3	Read materials
+14	Progress test	Offline	LO3	Read materials
+15	Chapter 6: Dictionaries and sets (part 1)	Offline	LO3	Read materials
+16	Chapter 6: Dictionaries and sets (part 2)	Offline	LO3	Read materials
+17	Chapter 6: Dictionaries and sets (part 3)	Offline	LO3	Read materials
+18	Chapter 7: Files and exceptions (part 1)	Offline	LO4	Read materials
+19	Chapter 7: Files and exceptions (part 2)	Offline	LO4	Read materials
+20	Chapter 8: Object-oriented Python (part 1)	Offline	LO4	Read materials
+21	Chapter 8: Object-oriented Python (part 2)	Offline	LO4	Read materials
+22	Chapter 9: CSV, JSON and SQLite (part 1)	Offline	LO4	Read materials
+23	Chapter 9: CSV, JSON and SQLite (part 2)	Offline	LO4	Read materials
+24	Chapter 9: CSV, JSON and SQLite (part 3)	Offline	LO5	Read materials
+25	Chapter 9: CSV, JSON and SQLite (part 4)	Offline	LO5	Read materials
+26	Chapter 10: Charts with matplotlib (part 1)	Offline	LO5	Read materials
+27	Chapter 10: Charts with matplotlib (part 2)	Offline	LO5	Read materials
+28	Review	Offline	LO5	Read materials
+Assessment
+Category	Type	Weight	Completion criteria
+Assignment	on-going	10%	>0
+Progress Test 1	on-going	10%	>0
+Progress Test 2	on-going	10%	>0
+Practical Exam	final	30%	>0
+Final Exam	final	40%	>0

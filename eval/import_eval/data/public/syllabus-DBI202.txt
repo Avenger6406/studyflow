@@ -1,0 +1,39 @@
+SYLLABUS
+1	Course Name	Introduction to Databases
+2	Course Code	DBI202
+3	No of credits	3
+4	Degree Level	Bachelor
+5	Time Allocation	Study hours (151h) = 45h contact hours + 1h final exam + 105h self-study
+6	Pre-requisite	None
+7	Scoring scale	10
+Session	Topic	Learning-Teaching Type	LO	Student's task
+1	Chapter 1: The relational model (part 1)	Offline	LO1	Read materials
+2	Chapter 1: The relational model (part 2)	Offline	LO1	Read materials
+3	Chapter 1: The relational model (part 3)	Offline	LO1	Read materials
+4	Chapter 2: Entity-relationship modelling (part 1)	Offline	LO1	Read materials
+5	Chapter 2: Entity-relationship modelling (part 2)	Offline	LO1	Read materials
+6	Chapter 2: Entity-relationship modelling (part 3)	Offline	LO2	Read materials
+7	Chapter 2: Entity-relationship modelling (part 4)	Offline	LO2	Read materials
+8	Chapter 3: Relational algebra (part 1)	Offline	LO2	Read materials
+9	Chapter 3: Relational algebra (part 2)	Offline	LO2	Read materials
+10	Chapter 3: Relational algebra (part 3)	Offline	LO2	Read materials
+11	Progress test	Offline	LO2	Read materials
+12	Chapter 4: SQL queries (part 1)	Offline	LO3	Read materials
+13	Chapter 4: SQL queries (part 2)	Offline	LO3	Read materials
+14	Chapter 5: Joins and subqueries (part 1)	Offline	LO3	Read materials
+15	Chapter 5: Joins and subqueries (part 2)	Offline	LO3	Read materials
+16	Chapter 5: Joins and subqueries (part 3)	Offline	LO3	Read materials
+17	Chapter 6: Normal forms (part 1)	Offline	LO3	Read materials
+18	Chapter 6: Normal forms (part 2)	Offline	LO4	Read materials
+19	Chapter 6: Normal forms (part 3)	Offline	LO4	Read materials
+20	Chapter 6: Normal forms (part 4)	Offline	LO4	Read materials
+21	Chapter 7: Transactions and indexes (part 1)	Offline	LO4	Read materials
+22	Chapter 7: Transactions and indexes (part 2)	Offline	LO4	Read materials
+23	Chapter 7: Transactions and indexes (part 3)	Offline	LO4	Read materials
+24	Review	Offline	LO5	Read materials
+Assessment
+Category	Type	Weight	Completion criteria
+Group Presentation	on-going	20%	>0
+Project	on-going	30%	>0
+Progress Test	on-going	10%	>0
+Final Exam	final	40%	>0

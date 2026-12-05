@@ -1,0 +1,64 @@
+{
+  "document_type": "exam_schedule",
+  "contains_personal_data": true,
+  "courses": [
+    {
+      "code": "SWR302",
+      "name": "Software Requirements",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-05"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "code": "SSG105",
+      "name": "Communication and In-Group Working Skills",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "code": "NWC204",
+      "name": "Computer Networking",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-09"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "code": "WED201c",
+      "name": "Web Design",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-20"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "document_type": "exam_schedule",
+  "contains_personal_data": true,
+  "courses": [
+    {
+      "code": "JPD113",
+      "name": "Elementary Japanese 1-A1.1",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-02"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "code": "OSG202",
+      "name": "Operating Systems",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "code": "NWC204",
+      "name": "Computer Networking",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-06"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "code": "CSD201",
+      "name": "Data Structures and Algorithms",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

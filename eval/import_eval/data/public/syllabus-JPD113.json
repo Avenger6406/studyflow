@@ -1,0 +1,85 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "JPD113",
+      "name": "Elementary Japanese 1-A1.1",
+      "self_study_hours": 90,
+      "chapters": [
+        {
+          "title": "Hiragana",
+          "sessions": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Katakana",
+          "sessions": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "title": "Greetings and introductions",
+          "sessions": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "title": "Numbers and time",
+          "sessions": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "title": "Daily activities",
+          "sessions": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "title": "Shopping",
+          "sessions": [
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "quiz",
+          "title": "Quiz",
+          "weight_percent": 10
+        },
+        {
+          "kind": "assignment",
+          "title": "Lab",
+          "weight_percent": 20
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test",
+          "weight_percent": 20
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 50
+        }
+      ]
+    }
+  ]
+}

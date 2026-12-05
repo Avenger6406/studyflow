@@ -1,0 +1,85 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "SSG105",
+      "name": "Communication and In-Group Working Skills",
+      "self_study_hours": 90,
+      "chapters": [
+        {
+          "title": "Communication basics",
+          "sessions": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Listening",
+          "sessions": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "Business writing",
+          "sessions": [
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "title": "Presentations",
+          "sessions": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "title": "Meetings",
+          "sessions": [
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "title": "Teamwork and conflict",
+          "sessions": [
+            19,
+            20,
+            21
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "presentation",
+          "title": "Group Presentation",
+          "weight_percent": 20
+        },
+        {
+          "kind": "project",
+          "title": "Project",
+          "weight_percent": 30
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test",
+          "weight_percent": 10
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 40
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "WED201c",
+      "name": "Web Design",
+      "self_study_hours": 100,
+      "chapters": [
+        {
+          "title": "HTML foundations",
+          "sessions": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "CSS and the box model",
+          "sessions": [
+            4,
+            5
+          ]
+        },
+        {
+          "title": "Responsive layout",
+          "sessions": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "title": "Typography and colour",
+          "sessions": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "title": "Forms and accessibility",
+          "sessions": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "title": "Introduction to JavaScript",
+          "sessions": [
+            16,
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "quiz",
+          "title": "Quiz",
+          "weight_percent": 10
+        },
+        {
+          "kind": "assignment",
+          "title": "Lab",
+          "weight_percent": 20
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test",
+          "weight_percent": 20
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 50
+        }
+      ]
+    }
+  ]
+}

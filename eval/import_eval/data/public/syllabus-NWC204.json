@@ -1,0 +1,97 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "NWC204",
+      "name": "Computer Networking",
+      "self_study_hours": 105,
+      "chapters": [
+        {
+          "title": "Networks and the Internet",
+          "sessions": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Application layer",
+          "sessions": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "Transport layer",
+          "sessions": [
+            8,
+            9
+          ]
+        },
+        {
+          "title": "Network layer",
+          "sessions": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Routing",
+          "sessions": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "title": "Link layer",
+          "sessions": [
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "title": "Wireless and mobile networks",
+          "sessions": [
+            20,
+            21,
+            22,
+            23
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "assignment",
+          "title": "Assignment",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 1",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 2",
+          "weight_percent": 10
+        },
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "weight_percent": 30
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 40
+        }
+      ]
+    }
+  ]
+}

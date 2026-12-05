@@ -1,0 +1,92 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "DBI202",
+      "name": "Introduction to Databases",
+      "self_study_hours": 105,
+      "chapters": [
+        {
+          "title": "The relational model",
+          "sessions": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Entity-relationship modelling",
+          "sessions": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "Relational algebra",
+          "sessions": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "title": "SQL queries",
+          "sessions": [
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Joins and subqueries",
+          "sessions": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "title": "Normal forms",
+          "sessions": [
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "title": "Transactions and indexes",
+          "sessions": [
+            21,
+            22,
+            23
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "presentation",
+          "title": "Group Presentation",
+          "weight_percent": 20
+        },
+        {
+          "kind": "project",
+          "title": "Project",
+          "weight_percent": 30
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test",
+          "weight_percent": 10
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 40
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+SYLLABUS
+1	Course Name	Software Requirements
+2	Course Code	SWR302
+3	No of credits	3
+4	Degree Level	Bachelor
+5	Time Allocation	Study hours (150h) = 45h contact hours + 1h final exam + 104h self-study
+6	Pre-requisite	None
+7	Scoring scale	10
+Session	Topic	Learning-Teaching Type	LO	Student's task
+1	Chapter 1: Requirements engineering overview (part 1)	Offline	LO1	Read materials
+2	Chapter 1: Requirements engineering overview (part 2)	Offline	LO1	Read materials
+3	Chapter 1: Requirements engineering overview (part 3)	Offline	LO1	Read materials
+4	Chapter 2: Elicitation (part 1)	Offline	LO1	Read materials
+5	Chapter 2: Elicitation (part 2)	Offline	LO1	Read materials
+6	Chapter 2: Elicitation (part 3)	Offline	LO2	Read materials
+7	Chapter 2: Elicitation (part 4)	Offline	LO2	Read materials
+8	Chapter 3: Use cases (part 1)	Offline	LO2	Read materials
+9	Chapter 3: Use cases (part 2)	Offline	LO2	Read materials
+10	Chapter 3: Use cases (part 3)	Offline	LO2	Read materials
+11	Progress test	Offline	LO2	Read materials
+12	Chapter 4: Analysis models (part 1)	Offline	LO3	Read materials
+13	Chapter 4: Analysis models (part 2)	Offline	LO3	Read materials
+14	Chapter 4: Analysis models (part 3)	Offline	LO3	Read materials
+15	Chapter 5: Specifying requirements (part 1)	Offline	LO3	Read materials
+16	Chapter 5: Specifying requirements (part 2)	Offline	LO3	Read materials
+17	Chapter 5: Specifying requirements (part 3)	Offline	LO3	Read materials
+18	Chapter 6: Validation (part 1)	Offline	LO4	Read materials
+19	Chapter 6: Validation (part 2)	Offline	LO4	Read materials
+20	Chapter 6: Validation (part 3)	Offline	LO4	Read materials
+21	Chapter 7: Requirements management (part 1)	Offline	LO4	Read materials
+22	Chapter 7: Requirements management (part 2)	Offline	LO4	Read materials
+23	Chapter 7: Requirements management (part 3)	Offline	LO4	Read materials
+24	Review	Offline	LO5	Read materials
+Assessment
+Category	Type	Weight	Completion criteria
+Assignment	on-going	10%	>0
+Progress Test 1	on-going	10%	>0
+Progress Test 2	on-going	10%	>0
+Practical Exam	final	30%	>0
+Final Exam	final	40%	>0

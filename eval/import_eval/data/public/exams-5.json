@@ -1,0 +1,64 @@
+{
+  "document_type": "exam_schedule",
+  "contains_personal_data": true,
+  "courses": [
+    {
+      "code": "SWT301",
+      "name": "Software Testing",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-01"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "code": "PRO192",
+      "name": "Object-Oriented Programming",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "code": "MAS291",
+      "name": "Statistics and Probability",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-05"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "code": "CSD201",
+      "name": "Data Structures and Algorithms",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

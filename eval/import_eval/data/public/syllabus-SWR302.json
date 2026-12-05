@@ -1,0 +1,97 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "SWR302",
+      "name": "Software Requirements",
+      "self_study_hours": 104,
+      "chapters": [
+        {
+          "title": "Requirements engineering overview",
+          "sessions": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Elicitation",
+          "sessions": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "Use cases",
+          "sessions": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "title": "Analysis models",
+          "sessions": [
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "title": "Specifying requirements",
+          "sessions": [
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": "Validation",
+          "sessions": [
+            18,
+            19,
+            20
+          ]
+        },
+        {
+          "title": "Requirements management",
+          "sessions": [
+            21,
+            22,
+            23
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "assignment",
+          "title": "Assignment",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 1",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 2",
+          "weight_percent": 10
+        },
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "weight_percent": 30
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 40
+        }
+      ]
+    }
+  ]
+}

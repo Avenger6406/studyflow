@@ -1,0 +1,116 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "PRP201c",
+      "name": "Python Programming",
+      "self_study_hours": 104,
+      "chapters": [
+        {
+          "title": "Python basics and the environment",
+          "sessions": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Control flow",
+          "sessions": [
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Functions and modules",
+          "sessions": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "Strings",
+          "sessions": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "title": "Lists and tuples",
+          "sessions": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Dictionaries and sets",
+          "sessions": [
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": "Files and exceptions",
+          "sessions": [
+            18,
+            19
+          ]
+        },
+        {
+          "title": "Object-oriented Python",
+          "sessions": [
+            20,
+            21
+          ]
+        },
+        {
+          "title": "CSV, JSON and SQLite",
+          "sessions": [
+            22,
+            23,
+            24,
+            25
+          ]
+        },
+        {
+          "title": "Charts with matplotlib",
+          "sessions": [
+            26,
+            27
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "assignment",
+          "title": "Assignment",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 1",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 2",
+          "weight_percent": 10
+        },
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "weight_percent": 30
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 40
+        }
+      ]
+    }
+  ]
+}

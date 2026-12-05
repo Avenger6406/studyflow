@@ -1,0 +1,40 @@
+SYLLABUS
+1	Course Name	Computer Networking
+2	Course Code	NWC204
+3	No of credits	3
+4	Degree Level	Bachelor
+5	Time Allocation	Study hours (151h) = 45h contact hours + 1h final exam + 105h self-study
+6	Pre-requisite	None
+7	Scoring scale	10
+Session	Topic	Learning-Teaching Type	LO	Student's task
+1	Chapter 1: Networks and the Internet (part 1)	Offline	LO1	Read materials
+2	Chapter 1: Networks and the Internet (part 2)	Offline	LO1	Read materials
+3	Chapter 1: Networks and the Internet (part 3)	Offline	LO1	Read materials
+4	Chapter 1: Networks and the Internet (part 4)	Offline	LO1	Read materials
+5	Chapter 2: Application layer (part 1)	Offline	LO1	Read materials
+6	Chapter 2: Application layer (part 2)	Offline	LO2	Read materials
+7	Chapter 2: Application layer (part 3)	Offline	LO2	Read materials
+8	Chapter 3: Transport layer (part 1)	Offline	LO2	Read materials
+9	Chapter 3: Transport layer (part 2)	Offline	LO2	Read materials
+10	Progress test	Offline	LO2	Read materials
+11	Chapter 4: Network layer (part 1)	Offline	LO2	Read materials
+12	Chapter 4: Network layer (part 2)	Offline	LO3	Read materials
+13	Chapter 4: Network layer (part 3)	Offline	LO3	Read materials
+14	Chapter 5: Routing (part 1)	Offline	LO3	Read materials
+15	Chapter 5: Routing (part 2)	Offline	LO3	Read materials
+16	Chapter 5: Routing (part 3)	Offline	LO3	Read materials
+17	Chapter 6: Link layer (part 1)	Offline	LO3	Read materials
+18	Chapter 6: Link layer (part 2)	Offline	LO4	Read materials
+19	Chapter 6: Link layer (part 3)	Offline	LO4	Read materials
+20	Chapter 7: Wireless and mobile networks (part 1)	Offline	LO4	Read materials
+21	Chapter 7: Wireless and mobile networks (part 2)	Offline	LO4	Read materials
+22	Chapter 7: Wireless and mobile networks (part 3)	Offline	LO4	Read materials
+23	Chapter 7: Wireless and mobile networks (part 4)	Offline	LO4	Read materials
+24	Review	Offline	LO5	Read materials
+Assessment
+Category	Type	Weight	Completion criteria
+Assignment	on-going	10%	>0
+Progress Test 1	on-going	10%	>0
+Progress Test 2	on-going	10%	>0
+Practical Exam	final	30%	>0
+Final Exam	final	40%	>0

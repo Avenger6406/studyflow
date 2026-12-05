@@ -1,0 +1,36 @@
+SYLLABUS
+1	Course Name	Software Testing
+2	Course Code	SWT301
+3	No of credits	3
+4	Degree Level	Bachelor
+5	Time Allocation	Study hours (150h) = 45h contact hours + 1h final exam + 104h self-study
+6	Pre-requisite	None
+7	Scoring scale	10
+Session	Topic	Learning-Teaching Type	LO	Student's task
+1	Chapter 1: Fundamentals of testing (part 1)	Offline	LO1	Read materials
+2	Chapter 1: Fundamentals of testing (part 2)	Offline	LO1	Read materials
+3	Chapter 2: Testing throughout the life cycle (part 1)	Offline	LO1	Read materials
+4	Chapter 2: Testing throughout the life cycle (part 2)	Offline	LO1	Read materials
+5	Chapter 3: Static testing (part 1)	Offline	LO1	Read materials
+6	Chapter 3: Static testing (part 2)	Offline	LO2	Read materials
+7	Chapter 3: Static testing (part 3)	Offline	LO2	Read materials
+8	Progress test	Offline	LO2	Read materials
+9	Chapter 4: Black-box test techniques (part 1)	Offline	LO2	Read materials
+10	Chapter 4: Black-box test techniques (part 2)	Offline	LO2	Read materials
+11	Chapter 4: Black-box test techniques (part 3)	Offline	LO2	Read materials
+12	Chapter 5: White-box test techniques (part 1)	Offline	LO3	Read materials
+13	Chapter 5: White-box test techniques (part 2)	Offline	LO3	Read materials
+14	Chapter 6: Test management (part 1)	Offline	LO3	Read materials
+15	Chapter 6: Test management (part 2)	Offline	LO3	Read materials
+16	Chapter 6: Test management (part 3)	Offline	LO3	Read materials
+17	Chapter 7: Tool support for testing (part 1)	Offline	LO3	Read materials
+18	Chapter 7: Tool support for testing (part 2)	Offline	LO4	Read materials
+19	Chapter 7: Tool support for testing (part 3)	Offline	LO4	Read materials
+20	Chapter 7: Tool support for testing (part 4)	Offline	LO4	Read materials
+21	Review	Offline	LO4	Read materials
+Assessment
+Category	Type	Weight	Completion criteria
+Quiz	on-going	10%	>0
+Lab	on-going	20%	>0
+Progress Test	on-going	20%	>0
+Final Exam	final	50%	>0

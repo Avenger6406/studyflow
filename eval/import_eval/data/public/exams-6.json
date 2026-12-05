@@ -1,0 +1,64 @@
+{
+  "document_type": "exam_schedule",
+  "contains_personal_data": true,
+  "courses": [
+    {
+      "code": "DBI202",
+      "name": "Introduction to Databases",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-02"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "code": "SSG105",
+      "name": "Communication and In-Group Working Skills",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "code": "WED201c",
+      "name": "Web Design",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "date": "2026-12-06"
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "code": "OSG202",
+      "name": "Operating Systems",
+      "chapters": [],
+      "assessments": [
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "date": "2026-12-16"
+        }
+      ]
+    }
+  ]
+}

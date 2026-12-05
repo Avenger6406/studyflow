@@ -1,0 +1,37 @@
+SYLLABUS
+1	Course Name	Elementary Japanese 1-A1.1
+2	Course Code	JPD113
+3	No of credits	3
+4	Degree Level	Bachelor
+5	Time Allocation	Study hours (136h) = 45h contact hours + 1h final exam + 90h self-study
+6	Pre-requisite	None
+7	Scoring scale	10
+Session	Topic	Learning-Teaching Type	LO	Student's task
+1	Chapter 1: Hiragana (part 1)	Offline	LO1	Read materials
+2	Chapter 1: Hiragana (part 2)	Offline	LO1	Read materials
+3	Chapter 1: Hiragana (part 3)	Offline	LO1	Read materials
+4	Chapter 1: Hiragana (part 4)	Offline	LO1	Read materials
+5	Chapter 2: Katakana (part 1)	Offline	LO1	Read materials
+6	Chapter 2: Katakana (part 2)	Offline	LO2	Read materials
+7	Chapter 2: Katakana (part 3)	Offline	LO2	Read materials
+8	Chapter 2: Katakana (part 4)	Offline	LO2	Read materials
+9	Chapter 3: Greetings and introductions (part 1)	Offline	LO2	Read materials
+10	Chapter 3: Greetings and introductions (part 2)	Offline	LO2	Read materials
+11	Chapter 3: Greetings and introductions (part 3)	Offline	LO2	Read materials
+12	Progress test	Offline	LO3	Read materials
+13	Chapter 4: Numbers and time (part 1)	Offline	LO3	Read materials
+14	Chapter 4: Numbers and time (part 2)	Offline	LO3	Read materials
+15	Chapter 4: Numbers and time (part 3)	Offline	LO3	Read materials
+16	Chapter 5: Daily activities (part 1)	Offline	LO3	Read materials
+17	Chapter 5: Daily activities (part 2)	Offline	LO3	Read materials
+18	Chapter 5: Daily activities (part 3)	Offline	LO4	Read materials
+19	Chapter 6: Shopping (part 1)	Offline	LO4	Read materials
+20	Chapter 6: Shopping (part 2)	Offline	LO4	Read materials
+21	Chapter 6: Shopping (part 3)	Offline	LO4	Read materials
+22	Review	Offline	LO4	Read materials
+Assessment
+Category	Type	Weight	Completion criteria
+Quiz	on-going	10%	>0
+Lab	on-going	20%	>0
+Progress Test	on-going	20%	>0
+Final Exam	final	50%	>0

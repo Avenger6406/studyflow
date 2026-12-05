@@ -1,0 +1,118 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "CSD201",
+      "name": "Data Structures and Algorithms",
+      "self_study_hours": 105,
+      "chapters": [
+        {
+          "title": "Complexity analysis",
+          "sessions": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "title": "Linked lists",
+          "sessions": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "title": "Stacks and queues",
+          "sessions": [
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "title": "Recursion",
+          "sessions": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "title": "Binary search trees",
+          "sessions": [
+            13,
+            14
+          ]
+        },
+        {
+          "title": "Balanced trees",
+          "sessions": [
+            16,
+            17
+          ]
+        },
+        {
+          "title": "Heaps and priority queues",
+          "sessions": [
+            18,
+            19,
+            20,
+            21
+          ]
+        },
+        {
+          "title": "Hashing",
+          "sessions": [
+            22,
+            23
+          ]
+        },
+        {
+          "title": "Sorting",
+          "sessions": [
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "title": "Graphs",
+          "sessions": [
+            27,
+            28,
+            29
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "assignment",
+          "title": "Assignment",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 1",
+          "weight_percent": 10
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test 2",
+          "weight_percent": 10
+        },
+        {
+          "kind": "practical_exam",
+          "title": "Practical Exam",
+          "weight_percent": 30
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 40
+        }
+      ]
+    }
+  ]
+}

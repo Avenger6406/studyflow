@@ -1,0 +1,89 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "SWT301",
+      "name": "Software Testing",
+      "self_study_hours": 104,
+      "chapters": [
+        {
+          "title": "Fundamentals of testing",
+          "sessions": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Testing throughout the life cycle",
+          "sessions": [
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Static testing",
+          "sessions": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "Black-box test techniques",
+          "sessions": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "title": "White-box test techniques",
+          "sessions": [
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Test management",
+          "sessions": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "title": "Tool support for testing",
+          "sessions": [
+            17,
+            18,
+            19,
+            20
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "quiz",
+          "title": "Quiz",
+          "weight_percent": 10
+        },
+        {
+          "kind": "assignment",
+          "title": "Lab",
+          "weight_percent": 20
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test",
+          "weight_percent": 20
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 50
+        }
+      ]
+    }
+  ]
+}

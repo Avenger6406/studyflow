@@ -1,0 +1,96 @@
+{
+  "document_type": "syllabus",
+  "contains_personal_data": false,
+  "courses": [
+    {
+      "code": "PRO192",
+      "name": "Object-Oriented Programming",
+      "self_study_hours": 104,
+      "chapters": [
+        {
+          "title": "Java fundamentals",
+          "sessions": [
+            1,
+            2
+          ]
+        },
+        {
+          "title": "Classes and objects",
+          "sessions": [
+            3,
+            4
+          ]
+        },
+        {
+          "title": "Encapsulation",
+          "sessions": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "title": "Inheritance",
+          "sessions": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "title": "Polymorphism",
+          "sessions": [
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Interfaces and abstract classes",
+          "sessions": [
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "title": "Collections",
+          "sessions": [
+            17,
+            18
+          ]
+        },
+        {
+          "title": "Exceptions and files",
+          "sessions": [
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "assessments": [
+        {
+          "kind": "presentation",
+          "title": "Group Presentation",
+          "weight_percent": 20
+        },
+        {
+          "kind": "project",
+          "title": "Project",
+          "weight_percent": 30
+        },
+        {
+          "kind": "progress_test",
+          "title": "Progress Test",
+          "weight_percent": 10
+        },
+        {
+          "kind": "final_exam",
+          "title": "Final Exam",
+          "weight_percent": 40
+        }
+      ]
+    }
+  ]
+}

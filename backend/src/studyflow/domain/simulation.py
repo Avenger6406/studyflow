@@ -39,6 +39,10 @@ class StudentModel:
     """Relative pace change from the first to the last day (e.g. -0.2: 20 % faster by the end)."""
     overrun: float = 1.25
     """The student keeps going past their planned time up to this multiple of the day's capacity."""
+    daily_effort: tuple[float, float] | None = None
+    """If set, the student ignores item labels and simply works through the plan in order for a
+    random share of the day's capacity (uniform in this range). Used to compare planners fairly:
+    same effort, different choice of what to study."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -107,17 +111,33 @@ def simulate(
         result.plans[day] = plan
         if record_state:
             result.estimates_on[day] = dict(pace)
-        budget = plan.capacity * student.overrun
+        effort_mode = student.daily_effort is not None
+        if effort_mode:
+            low, high = student.daily_effort  # type: ignore[misc]
+            budget = plan.capacity * rng.uniform(low, high)
+        else:
+            budget = plan.capacity * student.overrun
         spent = 0.0
         done: dict[str, float] = {}
         if plan.capacity > 0 and rng.random() >= student.missed_day_rate:
             for item in plan.items:
-                chance = student.adherence if item.kind is ItemKind.REQUIRED else student.ahead_rate
-                if rng.random() >= chance:
-                    continue
+                if not effort_mode:
+                    chance = student.adherence if item.kind is ItemKind.REQUIRED else student.ahead_rate
+                    if rng.random() >= chance:
+                        continue
                 true_pace = true_pace_on(student, item.course_id, day, semester)
                 actual = item.baseline_minutes * true_pace * rng.lognormvariate(0.0, student.noise_sigma)
                 if spent + actual > budget:
+                    if effort_mode and budget - spent >= 10:
+                        # Work on the item until the effort runs out: partial progress.
+                        fraction = (budget - spent) / actual
+                        credit = item.baseline_minutes * fraction
+                        part = budget - spent
+                        spent = budget
+                        done[item.chapter_id] = done.get(item.chapter_id, 0.0) + credit
+                        result.sessions.append(SimSession(day, item.course_id, item.chapter_id, item.kind,
+                                                          item.minutes, part, part, credit, False))
+                        samples.append(PaceSample(item.course_id, part / credit, credit, len(samples)))
                     break
                 spent += actual
                 recorded = actual * rng.uniform(4, 8) if rng.random() < student.forgot_timer_rate else actual

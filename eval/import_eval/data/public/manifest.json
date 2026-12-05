@@ -1,0 +1,380 @@
+[
+  {
+    "id": "syllabus-PRP201c-light",
+    "truth": "syllabus-PRP201c.json",
+    "images": [
+      "syllabus-PRP201c-light-info.png",
+      "syllabus-PRP201c-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-PRP201c-dark",
+    "truth": "syllabus-PRP201c.json",
+    "images": [
+      "syllabus-PRP201c-dark-info.png",
+      "syllabus-PRP201c-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-PRP201c-paste",
+    "truth": "syllabus-PRP201c.json",
+    "images": [],
+    "text": "syllabus-PRP201c.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-SWT301-light",
+    "truth": "syllabus-SWT301.json",
+    "images": [
+      "syllabus-SWT301-light-info.png",
+      "syllabus-SWT301-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-SWT301-dark",
+    "truth": "syllabus-SWT301.json",
+    "images": [
+      "syllabus-SWT301-dark-info.png",
+      "syllabus-SWT301-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-SWT301-paste",
+    "truth": "syllabus-SWT301.json",
+    "images": [],
+    "text": "syllabus-SWT301.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-DBI202-light",
+    "truth": "syllabus-DBI202.json",
+    "images": [
+      "syllabus-DBI202-light-info.png",
+      "syllabus-DBI202-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-DBI202-dark",
+    "truth": "syllabus-DBI202.json",
+    "images": [
+      "syllabus-DBI202-dark-info.png",
+      "syllabus-DBI202-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-DBI202-paste",
+    "truth": "syllabus-DBI202.json",
+    "images": [],
+    "text": "syllabus-DBI202.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-CSD201-light",
+    "truth": "syllabus-CSD201.json",
+    "images": [
+      "syllabus-CSD201-light-info.png",
+      "syllabus-CSD201-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-CSD201-dark",
+    "truth": "syllabus-CSD201.json",
+    "images": [
+      "syllabus-CSD201-dark-info.png",
+      "syllabus-CSD201-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-CSD201-paste",
+    "truth": "syllabus-CSD201.json",
+    "images": [],
+    "text": "syllabus-CSD201.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-MAS291-light",
+    "truth": "syllabus-MAS291.json",
+    "images": [
+      "syllabus-MAS291-light-info.png",
+      "syllabus-MAS291-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-MAS291-dark",
+    "truth": "syllabus-MAS291.json",
+    "images": [
+      "syllabus-MAS291-dark-info.png",
+      "syllabus-MAS291-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-MAS291-paste",
+    "truth": "syllabus-MAS291.json",
+    "images": [],
+    "text": "syllabus-MAS291.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-PRO192-light",
+    "truth": "syllabus-PRO192.json",
+    "images": [
+      "syllabus-PRO192-light-info.png",
+      "syllabus-PRO192-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-PRO192-dark",
+    "truth": "syllabus-PRO192.json",
+    "images": [
+      "syllabus-PRO192-dark-info.png",
+      "syllabus-PRO192-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-PRO192-paste",
+    "truth": "syllabus-PRO192.json",
+    "images": [],
+    "text": "syllabus-PRO192.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-SWR302-light",
+    "truth": "syllabus-SWR302.json",
+    "images": [
+      "syllabus-SWR302-light-info.png",
+      "syllabus-SWR302-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-SWR302-dark",
+    "truth": "syllabus-SWR302.json",
+    "images": [
+      "syllabus-SWR302-dark-info.png",
+      "syllabus-SWR302-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-SWR302-paste",
+    "truth": "syllabus-SWR302.json",
+    "images": [],
+    "text": "syllabus-SWR302.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-WED201c-light",
+    "truth": "syllabus-WED201c.json",
+    "images": [
+      "syllabus-WED201c-light-info.png",
+      "syllabus-WED201c-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-WED201c-dark",
+    "truth": "syllabus-WED201c.json",
+    "images": [
+      "syllabus-WED201c-dark-info.png",
+      "syllabus-WED201c-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-WED201c-paste",
+    "truth": "syllabus-WED201c.json",
+    "images": [],
+    "text": "syllabus-WED201c.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-OSG202-light",
+    "truth": "syllabus-OSG202.json",
+    "images": [
+      "syllabus-OSG202-light-info.png",
+      "syllabus-OSG202-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-OSG202-dark",
+    "truth": "syllabus-OSG202.json",
+    "images": [
+      "syllabus-OSG202-dark-info.png",
+      "syllabus-OSG202-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-OSG202-paste",
+    "truth": "syllabus-OSG202.json",
+    "images": [],
+    "text": "syllabus-OSG202.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-NWC204-light",
+    "truth": "syllabus-NWC204.json",
+    "images": [
+      "syllabus-NWC204-light-info.png",
+      "syllabus-NWC204-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-NWC204-dark",
+    "truth": "syllabus-NWC204.json",
+    "images": [
+      "syllabus-NWC204-dark-info.png",
+      "syllabus-NWC204-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-NWC204-paste",
+    "truth": "syllabus-NWC204.json",
+    "images": [],
+    "text": "syllabus-NWC204.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-JPD113-light",
+    "truth": "syllabus-JPD113.json",
+    "images": [
+      "syllabus-JPD113-light-info.png",
+      "syllabus-JPD113-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-JPD113-dark",
+    "truth": "syllabus-JPD113.json",
+    "images": [
+      "syllabus-JPD113-dark-info.png",
+      "syllabus-JPD113-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-JPD113-paste",
+    "truth": "syllabus-JPD113.json",
+    "images": [],
+    "text": "syllabus-JPD113.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "syllabus-SSG105-light",
+    "truth": "syllabus-SSG105.json",
+    "images": [
+      "syllabus-SSG105-light-info.png",
+      "syllabus-SSG105-light-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-SSG105-dark",
+    "truth": "syllabus-SSG105.json",
+    "images": [
+      "syllabus-SSG105-dark-info.png",
+      "syllabus-SSG105-dark-sessions.png"
+    ],
+    "text": null,
+    "kind": "syllabus-screenshot"
+  },
+  {
+    "id": "syllabus-SSG105-paste",
+    "truth": "syllabus-SSG105.json",
+    "images": [],
+    "text": "syllabus-SSG105.txt",
+    "kind": "syllabus-text"
+  },
+  {
+    "id": "exams-1",
+    "truth": "exams-1.json",
+    "images": [
+      "exams-1.png"
+    ],
+    "text": null,
+    "kind": "exam-schedule"
+  },
+  {
+    "id": "exams-2",
+    "truth": "exams-2.json",
+    "images": [
+      "exams-2.png"
+    ],
+    "text": null,
+    "kind": "exam-schedule"
+  },
+  {
+    "id": "exams-3",
+    "truth": "exams-3.json",
+    "images": [
+      "exams-3.png"
+    ],
+    "text": null,
+    "kind": "exam-schedule"
+  },
+  {
+    "id": "exams-4",
+    "truth": "exams-4.json",
+    "images": [
+      "exams-4.png"
+    ],
+    "text": null,
+    "kind": "exam-schedule"
+  },
+  {
+    "id": "exams-5",
+    "truth": "exams-5.json",
+    "images": [
+      "exams-5.png"
+    ],
+    "text": null,
+    "kind": "exam-schedule"
+  },
+  {
+    "id": "exams-6",
+    "truth": "exams-6.json",
+    "images": [
+      "exams-6.png"
+    ],
+    "text": null,
+    "kind": "exam-schedule"
+  }
+]
