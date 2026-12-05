@@ -1,0 +1,66 @@
+[project]
+name = "studyflow"
+version = "2.0.0"
+description = "Adaptive study planner: a deterministic pace-based scheduler, Bayesian pace calibration and AI-assisted syllabus import."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Cao Son Tung Duong" }]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165",
+    "uvicorn[standard]>=0.55",
+    "pydantic>=2.14",
+    "pydantic-settings>=2.16",
+    "sqlalchemy>=2.1",
+    "alembic>=1.20",
+    "argon2-cffi>=25.1",
+    "cryptography>=51.0",
+    "httpx>=0.29",
+    "pillow>=13.0",
+    "python-multipart>=0.0.34",
+    "tzdata>=2025.2",
+    "email-validator>=2.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2",
+    "pytest-cov>=7.1",
+    "hypothesis>=6.170",
+    "respx>=0.23",
+    "ruff>=0.17",
+    "mypy>=2.4",
+    "numpy>=2.5",
+    "matplotlib>=3.11",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/studyflow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+filterwarnings = ["error::DeprecationWarning:studyflow.*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "RUF", "PTH", "C4"]
+ignore = ["S101", "RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S105", "S106", "S311"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]
+mypy_path = "src"
+packages = ["studyflow"]

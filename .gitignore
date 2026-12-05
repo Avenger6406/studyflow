@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Node
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/test-results/
+frontend/playwright-report/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Private evaluation data (never committed: copyrighted course material / personal data)
+eval/data/private/
+eval/results/private/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
