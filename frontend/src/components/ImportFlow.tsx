@@ -231,7 +231,7 @@ export function AIImport({ mode, onDone }: { mode: 'syllabus' | 'exams'; onDone?
 function whoPays(own: boolean, operator: string, used: number, quota: number): string {
   if (own) return 'Uses your own AI key.';
   if (operator === 'gemini' || operator === 'openai') return `${Math.max(0, quota - used)} of ${quota} free AI imports left this month.`;
-  if (operator === 'replay') return 'Demo server: screenshots work for the sample documents. Pasted text always works.';
+  if (operator === 'replay') return 'This server has no AI key. Pasted text always works; for screenshots, add your own key in Settings.';
   return 'AI is off on this server. Pasted text still works.';
 }
 
