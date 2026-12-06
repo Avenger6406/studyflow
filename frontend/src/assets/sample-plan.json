@@ -1,0 +1,919 @@
+{
+ "semester": {
+  "name": "Fall 2026",
+  "start": "2026-09-07",
+  "end": "2026-12-13",
+  "today": "2026-11-10",
+  "week": 10,
+  "weeks": 14
+ },
+ "courses": [
+  {
+   "id": "c1",
+   "code": "PRP201c",
+   "name": "Python Programming",
+   "color": "#02948C"
+  },
+  {
+   "id": "c2",
+   "code": "SWT301",
+   "name": "Software Testing",
+   "color": "#DA7134"
+  },
+  {
+   "id": "c3",
+   "code": "WDU203c",
+   "name": "UI/UX Design",
+   "color": "#7D5ABC"
+  },
+  {
+   "id": "c4",
+   "code": "SSG105",
+   "name": "Communication and In-Group Working Skills",
+   "color": "#669014"
+  }
+ ],
+ "events": [
+  {
+   "course_id": "c1",
+   "kind": "progress_test",
+   "title": "Progress Test 1",
+   "due_date": "2026-09-30",
+   "is_milestone": true,
+   "done": true
+  },
+  {
+   "course_id": "c2",
+   "kind": "progress_test",
+   "title": "Progress Test 1",
+   "due_date": "2026-10-08",
+   "is_milestone": true,
+   "done": true
+  },
+  {
+   "course_id": "c4",
+   "kind": "progress_test",
+   "title": "Progress Test",
+   "due_date": "2026-10-13",
+   "is_milestone": true,
+   "done": true
+  },
+  {
+   "course_id": "c1",
+   "kind": "assignment",
+   "title": "Assignment",
+   "due_date": "2026-10-16",
+   "is_milestone": false,
+   "done": true
+  },
+  {
+   "course_id": "c1",
+   "kind": "progress_test",
+   "title": "Progress Test 2",
+   "due_date": "2026-10-28",
+   "is_milestone": true,
+   "done": true
+  },
+  {
+   "course_id": "c2",
+   "kind": "progress_test",
+   "title": "Progress Test 2",
+   "due_date": "2026-11-05",
+   "is_milestone": true,
+   "done": true
+  },
+  {
+   "course_id": null,
+   "kind": "report",
+   "title": "SWP391 iteration 3 report",
+   "due_date": "2026-11-12",
+   "is_milestone": false,
+   "done": false
+  },
+  {
+   "course_id": "c4",
+   "kind": "presentation",
+   "title": "Group presentation",
+   "due_date": "2026-11-13",
+   "is_milestone": false,
+   "done": false
+  },
+  {
+   "course_id": null,
+   "kind": "project",
+   "title": "SWP391 final project defence",
+   "due_date": "2026-11-19",
+   "is_milestone": false,
+   "done": false
+  },
+  {
+   "course_id": "c3",
+   "kind": "project",
+   "title": "Design project",
+   "due_date": "2026-11-20",
+   "is_milestone": false,
+   "done": false
+  },
+  {
+   "course_id": "c2",
+   "kind": "practical_exam",
+   "title": "Practical Exam",
+   "due_date": "2026-11-26",
+   "is_milestone": true,
+   "done": false
+  },
+  {
+   "course_id": "c1",
+   "kind": "practical_exam",
+   "title": "Practical Exam",
+   "due_date": "2026-11-28",
+   "is_milestone": true,
+   "done": false
+  },
+  {
+   "course_id": "c4",
+   "kind": "final_exam",
+   "title": "Final Exam",
+   "due_date": "2026-12-05",
+   "is_milestone": true,
+   "done": false
+  },
+  {
+   "course_id": "c1",
+   "kind": "final_exam",
+   "title": "Final Exam",
+   "due_date": "2026-12-08",
+   "is_milestone": true,
+   "done": false
+  },
+  {
+   "course_id": "c2",
+   "kind": "final_exam",
+   "title": "Final Exam",
+   "due_date": "2026-12-10",
+   "is_milestone": true,
+   "done": false
+  },
+  {
+   "course_id": "c3",
+   "kind": "final_exam",
+   "title": "Final Exam",
+   "due_date": "2026-12-11",
+   "is_milestone": true,
+   "done": false
+  }
+ ],
+ "days": [
+  {
+   "day": "2026-11-10",
+   "by_course": {
+    "c1": 14,
+    "c2": 20,
+    "c3": 6,
+    "c4": 23
+   }
+  },
+  {
+   "day": "2026-11-11",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-12",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-11-13",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-14",
+   "by_course": {
+    "c1": 20,
+    "c2": 32,
+    "c3": 25,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-11-15",
+   "by_course": {
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-16",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-17",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-18",
+   "by_course": {
+    "c1": 23,
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-19",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-11-20",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-21",
+   "by_course": {
+    "c1": 20,
+    "c2": 35,
+    "c3": 7,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-11-22",
+   "by_course": {
+    "c1": 20,
+    "c2": 20,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-23",
+   "by_course": {
+    "c1": 20,
+    "c2": 25,
+    "c3": 20,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-11-24",
+   "by_course": {
+    "c1": 15,
+    "c2": 26,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-25",
+   "by_course": {
+    "c3": 20,
+    "c4": 7
+   }
+  },
+  {
+   "day": "2026-11-26",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-27",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-28",
+   "by_course": {
+    "c3": 25
+   }
+  },
+  {
+   "day": "2026-11-29",
+   "by_course": {
+    "c3": 25
+   }
+  },
+  {
+   "day": "2026-11-30",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-12-01",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-12-02",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-12-03",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-12-04",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-12-05",
+   "by_course": {
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-12-06",
+   "by_course": {
+    "c3": 8
+   }
+  },
+  {
+   "day": "2026-12-07",
+   "by_course": {}
+  },
+  {
+   "day": "2026-12-08",
+   "by_course": {}
+  },
+  {
+   "day": "2026-12-09",
+   "by_course": {}
+  },
+  {
+   "day": "2026-12-10",
+   "by_course": {}
+  },
+  {
+   "day": "2026-12-11",
+   "by_course": {}
+  },
+  {
+   "day": "2026-12-12",
+   "by_course": {}
+  },
+  {
+   "day": "2026-12-13",
+   "by_course": {}
+  }
+ ],
+ "studied": [
+  {
+   "day": "2026-09-07",
+   "by_course": {
+    "c1": 17,
+    "c2": 41,
+    "c3": 15,
+    "c4": 16
+   }
+  },
+  {
+   "day": "2026-09-08",
+   "by_course": {
+    "c1": 22,
+    "c2": 19,
+    "c3": 23,
+    "c4": 16
+   }
+  },
+  {
+   "day": "2026-09-09",
+   "by_course": {
+    "c1": 18,
+    "c2": 30,
+    "c3": 13
+   }
+  },
+  {
+   "day": "2026-09-10",
+   "by_course": {
+    "c1": 15,
+    "c2": 42,
+    "c3": 24,
+    "c4": 19
+   }
+  },
+  {
+   "day": "2026-09-11",
+   "by_course": {
+    "c1": 13,
+    "c2": 24,
+    "c3": 23,
+    "c4": 16
+   }
+  },
+  {
+   "day": "2026-09-12",
+   "by_course": {
+    "c2": 53,
+    "c3": 22,
+    "c4": 32
+   }
+  },
+  {
+   "day": "2026-09-13",
+   "by_course": {
+    "c1": 19,
+    "c2": 22,
+    "c4": 16
+   }
+  },
+  {
+   "day": "2026-09-14",
+   "by_course": {
+    "c1": 18,
+    "c2": 40,
+    "c3": 95
+   }
+  },
+  {
+   "day": "2026-09-16",
+   "by_course": {
+    "c1": 18,
+    "c2": 22,
+    "c3": 14,
+    "c4": 16
+   }
+  },
+  {
+   "day": "2026-09-17",
+   "by_course": {
+    "c1": 26,
+    "c2": 25,
+    "c4": 10
+   }
+  },
+  {
+   "day": "2026-09-18",
+   "by_course": {
+    "c1": 17,
+    "c2": 17,
+    "c3": 25,
+    "c4": 17
+   }
+  },
+  {
+   "day": "2026-09-19",
+   "by_course": {
+    "c1": 31,
+    "c2": 40,
+    "c4": 24
+   }
+  },
+  {
+   "day": "2026-09-20",
+   "by_course": {
+    "c1": 10,
+    "c2": 22,
+    "c4": 17
+   }
+  },
+  {
+   "day": "2026-09-21",
+   "by_course": {
+    "c1": 19,
+    "c2": 15,
+    "c4": 26
+   }
+  },
+  {
+   "day": "2026-09-22",
+   "by_course": {
+    "c1": 16,
+    "c2": 42,
+    "c3": 23
+   }
+  },
+  {
+   "day": "2026-09-24",
+   "by_course": {
+    "c1": 26,
+    "c2": 21,
+    "c3": 21,
+    "c4": 15
+   }
+  },
+  {
+   "day": "2026-09-25",
+   "by_course": {
+    "c1": 14,
+    "c3": 17,
+    "c4": 19
+   }
+  },
+  {
+   "day": "2026-09-26",
+   "by_course": {
+    "c1": 17,
+    "c2": 55,
+    "c4": 19
+   }
+  },
+  {
+   "day": "2026-09-27",
+   "by_course": {
+    "c1": 17,
+    "c2": 19,
+    "c4": 22
+   }
+  },
+  {
+   "day": "2026-09-28",
+   "by_course": {
+    "c1": 67,
+    "c2": 19,
+    "c4": 29
+   }
+  },
+  {
+   "day": "2026-09-29",
+   "by_course": {
+    "c2": 30,
+    "c3": 24,
+    "c4": 21
+   }
+  },
+  {
+   "day": "2026-09-30",
+   "by_course": {
+    "c1": 174,
+    "c2": 17
+   }
+  },
+  {
+   "day": "2026-10-01",
+   "by_course": {
+    "c1": 15,
+    "c2": 54,
+    "c3": 171,
+    "c4": 14
+   }
+  },
+  {
+   "day": "2026-10-02",
+   "by_course": {
+    "c1": 18,
+    "c2": 42,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-10-03",
+   "by_course": {
+    "c1": 14,
+    "c2": 37,
+    "c3": 32,
+    "c4": 29
+   }
+  },
+  {
+   "day": "2026-10-04",
+   "by_course": {
+    "c2": 27,
+    "c3": 18,
+    "c4": 18
+   }
+  },
+  {
+   "day": "2026-10-05",
+   "by_course": {
+    "c1": 14,
+    "c2": 22,
+    "c3": 23,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-10-07",
+   "by_course": {
+    "c1": 18,
+    "c2": 17,
+    "c3": 10,
+    "c4": 18
+   }
+  },
+  {
+   "day": "2026-10-08",
+   "by_course": {
+    "c1": 24,
+    "c2": 24,
+    "c3": 90
+   }
+  },
+  {
+   "day": "2026-10-09",
+   "by_course": {
+    "c1": 16,
+    "c2": 26,
+    "c3": 17,
+    "c4": 18
+   }
+  },
+  {
+   "day": "2026-10-10",
+   "by_course": {
+    "c1": 26,
+    "c3": 24
+   }
+  },
+  {
+   "day": "2026-10-11",
+   "by_course": {
+    "c3": 5,
+    "c4": 36
+   }
+  },
+  {
+   "day": "2026-10-12",
+   "by_course": {
+    "c1": 4,
+    "c2": 23,
+    "c3": 15,
+    "c4": 80
+   }
+  },
+  {
+   "day": "2026-10-13",
+   "by_course": {
+    "c1": 21,
+    "c2": 36,
+    "c3": 16,
+    "c4": 13
+   }
+  },
+  {
+   "day": "2026-10-14",
+   "by_course": {
+    "c1": 17,
+    "c2": 17,
+    "c3": 16
+   }
+  },
+  {
+   "day": "2026-10-15",
+   "by_course": {
+    "c1": 20,
+    "c2": 187,
+    "c3": 25
+   }
+  },
+  {
+   "day": "2026-10-16",
+   "by_course": {
+    "c1": 27,
+    "c3": 34,
+    "c4": 14
+   }
+  },
+  {
+   "day": "2026-10-17",
+   "by_course": {
+    "c1": 19,
+    "c2": 108,
+    "c3": 7,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-10-19",
+   "by_course": {
+    "c1": 18,
+    "c2": 79,
+    "c3": 17,
+    "c4": 22
+   }
+  },
+  {
+   "day": "2026-10-20",
+   "by_course": {
+    "c1": 17,
+    "c2": 20,
+    "c3": 21,
+    "c4": 19
+   }
+  },
+  {
+   "day": "2026-10-21",
+   "by_course": {
+    "c1": 25,
+    "c2": 17,
+    "c3": 25
+   }
+  },
+  {
+   "day": "2026-10-22",
+   "by_course": {
+    "c1": 19,
+    "c3": 11,
+    "c4": 24
+   }
+  },
+  {
+   "day": "2026-10-23",
+   "by_course": {
+    "c1": 14,
+    "c2": 19,
+    "c3": 18
+   }
+  },
+  {
+   "day": "2026-10-24",
+   "by_course": {
+    "c2": 25,
+    "c4": 21
+   }
+  },
+  {
+   "day": "2026-10-25",
+   "by_course": {
+    "c2": 26,
+    "c3": 15
+   }
+  },
+  {
+   "day": "2026-10-26",
+   "by_course": {
+    "c1": 25,
+    "c2": 30,
+    "c3": 24,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-10-27",
+   "by_course": {
+    "c1": 7,
+    "c2": 36,
+    "c3": 18,
+    "c4": 20
+   }
+  },
+  {
+   "day": "2026-10-29",
+   "by_course": {
+    "c1": 13,
+    "c2": 50,
+    "c3": 15,
+    "c4": 26
+   }
+  },
+  {
+   "day": "2026-10-30",
+   "by_course": {
+    "c1": 36,
+    "c2": 27,
+    "c3": 22
+   }
+  },
+  {
+   "day": "2026-10-31",
+   "by_course": {
+    "c1": 14,
+    "c2": 58,
+    "c3": 22,
+    "c4": 17
+   }
+  },
+  {
+   "day": "2026-11-01",
+   "by_course": {
+    "c1": 17,
+    "c2": 16,
+    "c3": 25
+   }
+  },
+  {
+   "day": "2026-11-02",
+   "by_course": {
+    "c2": 42,
+    "c3": 20
+   }
+  },
+  {
+   "day": "2026-11-03",
+   "by_course": {
+    "c1": 20,
+    "c2": 49,
+    "c3": 16
+   }
+  },
+  {
+   "day": "2026-11-04",
+   "by_course": {
+    "c1": 10,
+    "c2": 32,
+    "c3": 16
+   }
+  },
+  {
+   "day": "2026-11-05",
+   "by_course": {
+    "c3": 14
+   }
+  },
+  {
+   "day": "2026-11-06",
+   "by_course": {
+    "c1": 29,
+    "c2": 26,
+    "c3": 26
+   }
+  },
+  {
+   "day": "2026-11-07",
+   "by_course": {
+    "c2": 35,
+    "c3": 19,
+    "c4": 25
+   }
+  },
+  {
+   "day": "2026-11-08",
+   "by_course": {
+    "c2": 20
+   }
+  },
+  {
+   "day": "2026-11-09",
+   "by_course": {
+    "c1": 18,
+    "c2": 33,
+    "c3": 34,
+    "c4": 14
+   }
+  }
+ ],
+ "today": {
+  "required_minutes": 63,
+  "capacity": 120,
+  "load": 0.55,
+  "items": [
+   {
+    "course_code": "SWT301",
+    "course_color": "#DA7134",
+    "chapter_title": "Test management and defect reports",
+    "minutes": 20,
+    "finishes_chapter": false,
+    "reason": "About 22 min a day keeps SWT301 on pace for its Practical Exam on Thu 26 Nov."
+   },
+   {
+    "course_code": "PRP201c",
+    "course_color": "#02948C",
+    "chapter_title": "Object-oriented Python",
+    "minutes": 14,
+    "finishes_chapter": true,
+    "reason": "About 16 min a day keeps PRP201c on pace for its Practical Exam on Sat 28 Nov."
+   },
+   {
+    "course_code": "WDU203c",
+    "course_color": "#7D5ABC",
+    "chapter_title": "Visual design principles",
+    "minutes": 6,
+    "finishes_chapter": true,
+    "reason": "About 18 min a day keeps WDU203c on pace for its Final Exam on Fri 11 Dec."
+   },
+   {
+    "course_code": "SSG105",
+    "course_color": "#669014",
+    "chapter_title": "Meetings and teamwork",
+    "minutes": 23,
+    "finishes_chapter": true,
+    "reason": "About 6 min a day keeps SSG105 on pace for its Final Exam on Sat 5 Dec."
+   }
+  ]
+ }
+}
