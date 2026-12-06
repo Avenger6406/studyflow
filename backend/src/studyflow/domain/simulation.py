@@ -135,8 +135,19 @@ def simulate(
                         part = budget - spent
                         spent = budget
                         done[item.chapter_id] = done.get(item.chapter_id, 0.0) + credit
-                        result.sessions.append(SimSession(day, item.course_id, item.chapter_id, item.kind,
-                                                          item.minutes, part, part, credit, False))
+                        result.sessions.append(
+                            SimSession(
+                                day,
+                                item.course_id,
+                                item.chapter_id,
+                                item.kind,
+                                item.minutes,
+                                part,
+                                part,
+                                credit,
+                                False,
+                            )
+                        )
                         samples.append(PaceSample(item.course_id, part / credit, credit, len(samples)))
                     break
                 spent += actual

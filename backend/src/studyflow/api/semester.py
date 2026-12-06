@@ -11,6 +11,7 @@ from studyflow.api.deps import DB, Ctx, CurrentSemester, CurrentUser
 from studyflow.domain.types import EventKind
 from studyflow.services import courses as course_service
 from studyflow.services import study
+from studyflow.services.insights import studied_by_day
 from studyflow.services.planning import event_out, forecast_view
 
 router = APIRouter(tags=["semester"])
@@ -31,8 +32,10 @@ def semester_out(ctx: Ctx, semester: m.Semester) -> s.SemesterOut:
 
 
 @router.get("/semester")
-def get_semester(semester: CurrentSemester, ctx: Ctx) -> s.SemesterOut:
-    return semester_out(ctx, semester)
+def get_semester(user: CurrentUser, ctx: Ctx, db: DB) -> s.SemesterOut | None:
+    """The semester, or null before setup (a new account is not an error)."""
+    semester = db.scalar(select(m.Semester).where(m.Semester.user_id == user.id))
+    return semester_out(ctx, semester) if semester else None
 
 
 @router.put("/semester")
@@ -81,6 +84,11 @@ def clear_override(day: str, semester: CurrentSemester, ctx: Ctx, db: DB) -> s.S
 @router.get("/semester/forecast")
 def get_forecast(semester: CurrentSemester, user: CurrentUser, ctx: Ctx, db: DB) -> list[s.ForecastDayOut]:
     return forecast_view(ctx, db, user, semester)
+
+
+@router.get("/semester/studied")
+def get_studied(semester: CurrentSemester, user: CurrentUser, ctx: Ctx, db: DB) -> list[s.StudiedDayOut]:
+    return studied_by_day(ctx, db, user, semester)
 
 
 # ------------------------------------------------------------------ courses

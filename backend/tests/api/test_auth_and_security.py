@@ -68,10 +68,14 @@ def test_login_is_rate_limited_per_email(client: TestClient) -> None:
 
 def test_logout_invalidates_the_session_server_side(client: TestClient) -> None:
     register(client)
+    assert client.get("/api/v1/auth/session").json()["user"]["display_name"] == "Duong"
     token = client.cookies.get("sf_session")
     client.post("/api/v1/auth/logout")
     client.cookies.set("sf_session", token or "")
     assert client.get("/api/v1/auth/me").status_code == 401
+    # The web app asks this on every page load: a visitor gets 200 and no user.
+    r = client.get("/api/v1/auth/session")
+    assert r.status_code == 200 and r.json() == {"user": None}
 
 
 def test_state_changing_requests_need_the_csrf_header(client: TestClient) -> None:

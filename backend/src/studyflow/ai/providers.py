@@ -116,10 +116,12 @@ class GeminiProvider:
         model: str,
         *,
         timeout: float = 60.0,
+        thinking_level: str = "low",
         base_url: str = "https://generativelanguage.googleapis.com/v1beta",
         client: httpx.Client | None = None,
     ) -> None:
         self.model = model
+        self.thinking_level = thinking_level
         self._key = api_key
         self._url = f"{base_url.rstrip('/')}/models/{model}:generateContent"
         self._client = client or httpx.Client(timeout=timeout)
@@ -142,15 +144,20 @@ class GeminiProvider:
             from studyflow.ai.prompts import fence_text
 
             parts.append({"text": fence_text(text)})
+        config: dict[str, Any] = {
+            "responseMimeType": "application/json",
+            "responseJsonSchema": schema,
+            "temperature": 0,
+            "maxOutputTokens": 8192,
+        }
+        if self.thinking_level:
+            # Reading a table off a screenshot needs little reasoning, and thinking tokens are
+            # billed as output: "low" keeps the cost and the wait down (see eval/import_eval).
+            config["thinkingConfig"] = {"thinkingLevel": self.thinking_level}
         return {
             "systemInstruction": {"parts": [{"text": system}]},
             "contents": [{"role": "user", "parts": parts}],
-            "generationConfig": {
-                "responseMimeType": "application/json",
-                "responseJsonSchema": schema,
-                "temperature": 0,
-                "maxOutputTokens": 8192,
-            },
+            "generationConfig": config,
         }
 
     def complete(

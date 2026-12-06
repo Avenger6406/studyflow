@@ -33,6 +33,8 @@ class Settings(BaseSettings):
     """Operator-paid provider. ``replay`` serves recorded answers only (demo and CI, costs nothing)."""
     gemini_api_key: SecretStr | None = None
     gemini_model: str = "gemini-flash-latest"
+    gemini_thinking_level: Literal["", "low", "medium", "high"] = "low"
+    """Gemini 3 thinking level; empty uses the model's default. Thinking tokens are billed as output."""
     openai_base_url: str = "http://localhost:11434/v1"
     """Any OpenAI-compatible server. The default is a local Ollama: zero cost per call, data stays local."""
     openai_api_key: SecretStr | None = None
@@ -48,6 +50,8 @@ class Settings(BaseSettings):
     # --- demo ------------------------------------------------------------------------------
     demo_enabled: bool = True
     demo_ttl_hours: int = 24
+    demo_seed: int | None = None
+    """Fix the demo student's simulated history (screenshots, end-to-end tests). Random by default."""
 
     @model_validator(mode="after")
     def _production_guards(self) -> Settings:

@@ -8,7 +8,7 @@ from sqlalchemy import delete, select
 from studyflow import models as m
 from studyflow import schemas as s
 from studyflow.ai.schema import clean_text
-from studyflow.api.deps import DB, Ctx, CurrentUser, client_ip
+from studyflow.api.deps import DB, Ctx, CurrentUser, OptionalUser, client_ip
 from studyflow.security.passwords import hash_password, needs_rehash, password_problem, verify_password
 from studyflow.security.tokens import SESSION_COOKIE, hash_token, new_session_token
 from studyflow.services.context import AppContext
@@ -126,6 +126,12 @@ def logout(request: Request, response: Response, db: DB) -> None:
 @router.get("/me")
 def me(user: CurrentUser) -> s.UserOut:
     return user_out(user)
+
+
+@router.get("/session")
+def session_state(user: OptionalUser) -> s.SessionStateOut:
+    """Who is signed in, if anyone. Always 200: a visitor is not an error worth logging in the browser."""
+    return s.SessionStateOut(user=user_out(user) if user else None)
 
 
 @router.patch("/me")

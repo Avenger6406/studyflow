@@ -30,6 +30,11 @@ _SELF_STUDY = [
 ]
 _SESSION = re.compile(r"^\s*(\d{1,2})\s*[\t|]\s*(.+)$")
 _UNIT = re.compile(r"(?i)\b(?:chapter|unit|module|lesson|chương|bài)\s*(\d{1,2})\b[:.\-\s]*")
+# A session that covers part of a chapter: the chapter title is what comes before the suffix.
+_PART_SUFFIX = re.compile(
+    r"(?i)\s*(?:[-–(,]\s*)?(?:part|phần)\s*\d+\)?\s*$"  # "(part 1)", "- Part 2", ", part 3"
+    r"|\s*\((?:cont\.?|continued|tiếp)\)\s*$"  # "(cont.)", "(tiếp)"
+)
 _SKIP_TOPIC = re.compile(r"(?i)\b(review|revision|exam|progress test|final|orientation|ôn tập|kiểm tra)\b")
 _PERCENT = re.compile(r"(\d{1,3}(?:[.,]\d+)?)\s*%")
 _ASSESSMENT_WORDS = re.compile(
@@ -71,7 +76,7 @@ def _group_chapters(sessions: Sequence[tuple[int, str]]) -> list[dict[str, Any]]
             unit = _UNIT.search(topic)
             key = unit.group(1) if unit else current_key
             if key != current_key or not groups:
-                title = _UNIT.sub("", topic).strip(" :-") or topic
+                title = _PART_SUFFIX.sub("", _UNIT.sub("", topic)).strip(" :-") or topic
                 groups.append((title, [number]))
                 current_key = key
             else:
@@ -80,7 +85,8 @@ def _group_chapters(sessions: Sequence[tuple[int, str]]) -> list[dict[str, Any]]
         size = 3 if len(teaching) > 12 else 2 if len(teaching) > 6 else 1
         for i in range(0, len(teaching), size):
             chunk = teaching[i : i + size]
-            groups.append((chunk[0][1], [n for n, _ in chunk]))
+            title = _PART_SUFFIX.sub("", chunk[0][1]).strip(" :-") or chunk[0][1]
+            groups.append((title, [n for n, _ in chunk]))
     average = sum(len(s) for _, s in groups) / len(groups)
     return [
         {

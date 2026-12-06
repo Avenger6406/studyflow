@@ -89,7 +89,8 @@ def create_demo_user(ctx: AppContext, db: Session) -> m.User:
     from studyflow.services.courses import add_assessments
     from studyflow.services.planning import capacity_of, to_domain, window
 
-    rng = random.Random(secrets.randbits(32))  # noqa: S311 - demo data, not security
+    seed = ctx.settings.demo_seed if ctx.settings.demo_seed is not None else secrets.randbits(32)
+    rng = random.Random(seed)  # noqa: S311 - demo data, not security
     user = m.User(
         email=f"demo-{secrets.token_hex(6)}@demo.studyflow.invalid",
         display_name="Demo Student",

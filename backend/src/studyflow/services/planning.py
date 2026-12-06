@@ -17,19 +17,19 @@ from studyflow.domain.planner import DayPlan, SemesterWindow, Target, plan_day
 from studyflow.domain.types import Capacity, Chapter, ChapterStatus, Course, Event, EventKind
 from studyflow.services.context import AppContext
 
+# Course colours: eight hues in a fixed order, checked for colour-blind separation
+# between neighbouring lanes (worst adjacent CVD delta E 9.3 light, 10.3 dark). The
+# web client swaps each for a lighter step in dark mode. Every lane and chip also
+# carries the course code, so colour is never the only cue.
 PALETTE = [
-    "#6366F1",
-    "#0EA5E9",
-    "#10B981",
-    "#F59E0B",
-    "#EC4899",
-    "#8B5CF6",
-    "#14B8A6",
-    "#F97316",
-    "#EF4444",
-    "#84CC16",
-    "#06B6D4",
-    "#D946EF",
+    "#02948C",  # teal
+    "#DA7134",  # orange
+    "#7D5ABC",  # violet
+    "#669014",  # olive
+    "#C95A8C",  # pink
+    "#058AC2",  # sky
+    "#C89509",  # gold
+    "#8C3F91",  # plum
 ]
 
 ESTIMATOR = BayesianPace()

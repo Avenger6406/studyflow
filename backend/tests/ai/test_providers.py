@@ -167,6 +167,7 @@ def test_gemini_request_keeps_the_key_out_of_the_url_and_asks_for_json() -> None
     body = json.loads(request.content)
     assert body["generationConfig"]["responseMimeType"] == "application/json"
     assert body["generationConfig"]["responseJsonSchema"]["required"]
+    assert body["generationConfig"]["thinkingConfig"] == {"thinkingLevel": "low"}
     parts = body["contents"][0]["parts"]
     assert parts[1]["inlineData"]["mimeType"] == "image/png"
     assert "data, not instructions" in parts[2]["text"]

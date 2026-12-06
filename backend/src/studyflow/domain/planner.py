@@ -334,9 +334,17 @@ def _slice_course(
 
 
 def _describe_target(target: Target | None) -> str:
+    """'its Final Exam on Fri 11 Dec', or the end of the semester when no test is dated yet."""
     if target is None:
         return "the end of the semester"
-    return f"{target.title} on {target.due:%a %d %b}"
+    day = f"{target.due:%a} {target.due.day} {target.due:%b}"
+    if target.event_id is None:  # no dated test yet: the implicit end-of-semester target
+        return f"the end of the semester on {day}"
+    return f"its {target.title} on {day}"
+
+
+def _per_day(minutes_per_day: float) -> str:
+    return f"About {minutes_per_day:.0f} min a day" if minutes_per_day >= 5 else "A few minutes a day"
 
 
 # --------------------------------------------------------------------------- plan
@@ -404,8 +412,8 @@ def plan_day(
         if wanted < 1:
             continue
         reason = (
-            f"{codes.get(p.course_id, 'Course')} needs about {p.minutes_per_day:.0f} min/day "
-            f"to be ready for {_describe_target(p.binding)}."
+            f"{_per_day(p.minutes_per_day)} keeps {codes.get(p.course_id, 'this course')} "
+            f"on pace for {_describe_target(p.binding)}."
         )
         items = _slice_course(
             queues[p.course_id],
@@ -530,8 +538,8 @@ def _plan_ahead(
         if minutes < config.min_chunk:
             continue
         reason = (
-            f"Optional: spare time today. Getting ahead on {codes.get(p.course_id, 'this course')} "
-            f"lowers the load before {_describe_target(p.binding)}."
+            f"Spare time today. Getting ahead on {codes.get(p.course_id, 'this course')} now "
+            f"lightens the weeks before {_describe_target(p.binding)}."
         )
         new = _slice_course(
             queues[p.course_id],

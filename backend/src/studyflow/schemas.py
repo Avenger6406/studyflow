@@ -51,6 +51,10 @@ class UserOut(APIModel):
 # ------------------------------------------------------------------ semester
 
 
+class SessionStateOut(BaseModel):
+    user: UserOut | None
+
+
 class SemesterIn(BaseModel):
     name: str = Field(min_length=1, max_length=80)
     start_date: dt.date
@@ -314,6 +318,13 @@ class PostponeIn(BaseModel):
 
 
 # ------------------------------------------------------------------ insights
+
+
+class StudiedDayOut(BaseModel):
+    """Minutes actually studied per course on one past day (finished sessions only)."""
+
+    day: dt.date
+    by_course: dict[str, float]
 
 
 class DailyMinutes(BaseModel):

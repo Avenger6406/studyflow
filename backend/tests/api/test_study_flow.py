@@ -55,6 +55,9 @@ def test_a_full_session_cycle_updates_progress_and_pace(student: TestClient, clo
     today = student.get("/api/v1/today").json()
     assert today["studied_minutes"] == 50
     assert len(today["completed_today"]) == 1
+    # The pace strip draws real study behind the plan.
+    studied = student.get("/api/v1/semester/studied").json()
+    assert studied == [{"day": "2026-10-06", "by_course": {course["id"]: 50.0}}]
 
 
 def test_a_forgotten_timer_can_be_corrected_but_never_inflated(student: TestClient, clock: Clock) -> None:
@@ -175,7 +178,7 @@ def test_insights_after_some_study(student: TestClient, clock: Clock) -> None:
         clock.advance(days=1)
     data = student.get("/api/v1/insights").json()
     assert data["sessions"] == 3
-    assert data["streak_days"] == 0 or data["streak_days"] >= 1
+    assert data["streak_days"] == 3  # three days in a row, counted up to yesterday
     assert data["courses"][0]["chapters_total"] == 8
     assert data["adherence"] is not None
 
@@ -202,6 +205,9 @@ def test_setup_fits_the_semester_to_the_students_time(client: TestClient) -> Non
     from tests.conftest import SEMESTER, register
 
     register(client)
+    # A new account has no semester yet: the setup screen asks, the planner refuses.
+    assert client.get("/api/v1/semester").json() is None
+    assert client.get("/api/v1/today").status_code == 409
     client.put("/api/v1/semester", json=SEMESTER)
     for code in ("PRP201c", "SWT301", "DBI202", "CSD201", "MAS291"):
         assert client.post("/api/v1/courses", json={**COURSE, "code": code}).status_code == 201

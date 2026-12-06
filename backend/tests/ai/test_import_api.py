@@ -59,6 +59,13 @@ def test_rule_based_parser_reads_an_flm_style_paste() -> None:
     assert weights == [10, 10, 10, 30, 40]
 
 
+def test_session_parts_merge_into_one_chapter_title() -> None:
+    text = FLM_TEXT.replace("Chapter 1: Introduction to Python", "Chapter 1: Introduction to Python (part 1)")
+    text = text.replace("Chapter 2: Control flow", "Chapter 2: Control flow - Part 1")
+    titles = [c["title"] for c in extract_from_text(text)["courses"][0]["chapters"]]
+    assert titles[:2] == ["Introduction to Python", "Control flow"]
+
+
 def test_paste_import_works_without_any_ai_and_costs_nothing(client: TestClient) -> None:
     setup_semester(client)
     r = client.post("/api/v1/import/extract", data={"text": FLM_TEXT})

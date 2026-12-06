@@ -54,7 +54,10 @@ def resolve_provider(ctx: AppContext, user: m.User, has_images: bool) -> tuple[E
     key = own_key(ctx, user)
     if key and user.ai_provider == "gemini":
         return GeminiProvider(
-            key, user.ai_model or settings.gemini_model, timeout=settings.ai_timeout_seconds
+            key,
+            user.ai_model or settings.gemini_model,
+            timeout=settings.ai_timeout_seconds,
+            thinking_level=settings.gemini_thinking_level,
         ), "user"
     if key and user.ai_provider == "openai":
         return OpenAICompatibleProvider(
@@ -68,6 +71,7 @@ def resolve_provider(ctx: AppContext, user: m.User, has_images: bool) -> tuple[E
             settings.gemini_api_key.get_secret_value(),
             settings.gemini_model,
             timeout=settings.ai_timeout_seconds,
+            thinking_level=settings.gemini_thinking_level,
         ), "operator"
     if settings.ai_provider == "openai":
         secret = settings.openai_api_key.get_secret_value() if settings.openai_api_key else None

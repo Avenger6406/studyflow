@@ -59,6 +59,17 @@ def current_user(request: Request, ctx: Ctx, db: DB) -> User:
 CurrentUser = Annotated[User, Depends(current_user)]
 
 
+def optional_user(request: Request, ctx: Ctx, db: DB) -> User | None:
+    """The signed-in user, or None for a visitor (no error)."""
+    try:
+        return current_user(request, ctx, db)
+    except HTTPException:
+        return None
+
+
+OptionalUser = Annotated[User | None, Depends(optional_user)]
+
+
 def current_semester(user: CurrentUser, db: DB) -> Semester:
     semester = db.scalar(select(Semester).where(Semester.user_id == user.id))
     if semester is None:
