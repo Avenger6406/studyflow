@@ -1,0 +1,17 @@
+# Only what the Dockerfile copies is needed; everything else stays out of the build context.
+**/.git
+**/.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+frontend/dist
+backend/data
+backend/tests
+eval
+e2e
+docs
+*.db
+.env
+.env.*

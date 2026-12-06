@@ -142,3 +142,16 @@ def test_users_cannot_touch_each_others_data(student: TestClient) -> None:
     assert intruder.post("/api/v1/sessions", json={"chapter_id": chapter_id}).status_code == 404
     assert intruder.post(f"/api/v1/chapters/{chapter_id}/skip").status_code == 404
     assert intruder.delete(f"/api/v1/courses/{course['id']}").status_code == 404
+
+
+def test_production_refuses_to_start_without_its_own_secret_and_secure_cookies() -> None:
+    import pytest
+    from pydantic import ValidationError
+
+    from studyflow.config import Settings
+
+    with pytest.raises(ValidationError, match="SECRET_KEY"):
+        Settings(env="prod", cookie_secure=True)  # random per-process key: stored AI keys lost on restart
+    with pytest.raises(ValidationError, match="COOKIE_SECURE"):
+        Settings(env="prod", secret_key="x" * 48)  # type: ignore[arg-type]
+    assert Settings(env="prod", secret_key="x" * 48, cookie_secure=True).env == "prod"  # type: ignore[arg-type]

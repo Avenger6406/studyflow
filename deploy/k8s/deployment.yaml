@@ -1,0 +1,55 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: studyflow
+  labels: { app.kubernetes.io/name: studyflow }
+spec:
+  # SQLite on a ReadWriteOnce volume: one replica, and the old pod stops before the new one starts.
+  # Moving to Postgres (SQLAlchemy + Alembic already support it) is what scaling out would need.
+  replicas: 1
+  strategy: { type: Recreate }
+  selector:
+    matchLabels: { app.kubernetes.io/name: studyflow }
+  template:
+    metadata:
+      labels: { app.kubernetes.io/name: studyflow }
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        seccompProfile: { type: RuntimeDefault }
+      containers:
+        - name: studyflow
+          image: ghcr.io/avenger6406/studyflow:latest
+          ports:
+            - { name: http, containerPort: 8000 }
+          envFrom:
+            - secretRef: { name: studyflow }
+          env:
+            - { name: STUDYFLOW_COOKIE_SECURE, value: "true" }
+            - { name: STUDYFLOW_TRUSTED_PROXIES, value: "1" }  # the ingress controller
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: ["ALL"] }
+          volumeMounts:
+            - { name: data, mountPath: /data }
+            - { name: tmp, mountPath: /tmp }
+          readinessProbe:
+            httpGet: { path: /readyz, port: http }
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: { path: /healthz, port: http }
+            periodSeconds: 20
+            failureThreshold: 3
+          resources:
+            requests: { cpu: 100m, memory: 192Mi }
+            limits: { memory: 512Mi }
+      volumes:
+        - name: data
+          persistentVolumeClaim: { claimName: studyflow-data }
+        - name: tmp
+          emptyDir: { sizeLimit: 64Mi }

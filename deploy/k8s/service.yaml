@@ -1,0 +1,40 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: studyflow
+  labels: { app.kubernetes.io/name: studyflow }
+spec:
+  selector: { app.kubernetes.io/name: studyflow }
+  ports:
+    - { name: http, port: 80, targetPort: http }
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: studyflow-data
+spec:
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests: { storage: 1Gi }
+---
+# Only the ingress controller may reach the pod; the pod may only reach DNS and HTTPS (the AI API).
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: studyflow
+spec:
+  podSelector:
+    matchLabels: { app.kubernetes.io/name: studyflow }
+  policyTypes: ["Ingress", "Egress"]
+  ingress:
+    - from:
+        - namespaceSelector:
+            matchLabels: { kubernetes.io/metadata.name: ingress-nginx }
+      ports:
+        - { port: 8000 }
+  egress:
+    - ports:
+        - { port: 53, protocol: UDP }
+        - { port: 53, protocol: TCP }
+    - ports:
+        - { port: 443, protocol: TCP }

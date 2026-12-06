@@ -5,5 +5,5 @@ FastAPI service, planning domain and AI import. See the repository README for th
 ```bash
 uv sync
 uv run pytest
-uv run uvicorn studyflow.main:app --reload
+uv run uvicorn --factory studyflow.main:create_app --reload
 ```

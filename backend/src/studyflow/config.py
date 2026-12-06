@@ -56,7 +56,9 @@ class Settings(BaseSettings):
     @model_validator(mode="after")
     def _production_guards(self) -> Settings:
         if self.env == "prod":
-            if len(self.secret_key.get_secret_value()) < 32:
+            # The default is random per process: fine for development, but in production a restart
+            # would make every stored AI key unreadable. Production must set it explicitly.
+            if "secret_key" not in self.model_fields_set or len(self.secret_key.get_secret_value()) < 32:
                 raise ValueError("STUDYFLOW_SECRET_KEY must be set to at least 32 characters in production")
             if not self.cookie_secure:
                 raise ValueError("STUDYFLOW_COOKIE_SECURE must be true in production")
