@@ -10,7 +10,7 @@ COPY frontend/ ./
 RUN npm run build
 
 # ---- 2. Python dependencies -------------------------------------------------------------------
-FROM python:3.13-slim AS deps
+FROM python:3.15-slim AS deps
 COPY --from=ghcr.io/astral-sh/uv:0.13 /uv /usr/local/bin/uv
 ENV UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy UV_PYTHON_DOWNLOADS=never UV_PROJECT_ENVIRONMENT=/app/.venv
 WORKDIR /src
@@ -21,7 +21,7 @@ COPY backend/src ./src
 RUN uv sync --frozen --no-dev --no-editable
 
 # ---- 3. runtime -------------------------------------------------------------------------------
-FROM python:3.13-slim AS runtime
+FROM python:3.15-slim AS runtime
 LABEL org.opencontainers.image.title="StudyFlow" \
       org.opencontainers.image.description="Study planner that paces every course to its exams" \
       org.opencontainers.image.source="https://github.com/Avenger6406/studyflow" \
