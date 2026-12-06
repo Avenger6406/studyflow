@@ -1,0 +1,15 @@
+# Secret scanning: gitleaks' default rules, minus placeholder values that are obviously not secrets.
+title = "StudyFlow"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Fake keys and passwords in tests, examples and local tooling"
+paths = [
+  '''^backend/tests/''',
+  '''^e2e/''',
+  '''^backend/scripts/''',
+  '''^\.env\.example$''',
+  '''\.example\.ya?ml$''',
+]
