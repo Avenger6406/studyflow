@@ -26,8 +26,10 @@ LABEL org.opencontainers.image.title="StudyFlow" \
       org.opencontainers.image.description="Study planner that paces every course to its exams" \
       org.opencontainers.image.source="https://github.com/Avenger6406/studyflow" \
       org.opencontainers.image.licenses="MIT"
-# Security fixes released since the base image was built, then an unprivileged user.
+# Security fixes released since the base image was built, then an unprivileged user. pip goes too:
+# nothing installs packages at runtime, and the libraries pip bundles only widen what an attacker could use.
 RUN apt-get update && apt-get upgrade --yes --no-install-recommends && rm -rf /var/lib/apt/lists/* \
+ && python -m pip uninstall --yes --quiet pip \
  && groupadd --system --gid 10001 studyflow \
  && useradd --system --uid 10001 --gid studyflow --no-create-home --shell /usr/sbin/nologin studyflow \
  && mkdir /data && chown studyflow:studyflow /data

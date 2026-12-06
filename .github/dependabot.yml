@@ -12,9 +12,19 @@ updates:
       javascript:
         patterns: ["*"]
         update-types: [minor, patch]
+    # Major versions change APIs (TypeScript 7, the next Vite or React): upgraded by hand, with the code.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
   - package-ecosystem: docker
     directory: /
     schedule: { interval: weekly }
+    # A new Python or Node line is a deliberate upgrade: image, CI and lockfiles move together.
+    ignore:
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      - dependency-name: node
+        update-types: ["version-update:semver-major"]
