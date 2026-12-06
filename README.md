@@ -125,6 +125,9 @@ docs/       Requirements, architecture, AI and cost, screenshots
 
 ## Run it
 
+**Quickest** (needs [uv](https://docs.astral.sh/uv/) and Node.js 22+): `./run.sh`, or `.\run.ps1` in Windows
+PowerShell. It builds the web app and serves everything at http://localhost:8000; click "Try the demo".
+
 **With Docker** (one container serves the API and the web app):
 
 ```bash
